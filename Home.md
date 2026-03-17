@@ -1,15 +1,30 @@
 # *Welcome to the Movementum wiki!*
 \
 \
-this wiki is primarily made by File and (unwillingly) MozzieGlazer
+this wiki is primarily made by File and MozzieGlazer
 \
 \
 This wiki is a WIP and will be constantly updating
 \
 \
-***Default Controls***
+***What is added by the mod?***
+\
+(Anything struck out is a upcoming feature)
 
-- Slide | Left Control
-- Air Stride | Space
+——————Movement——————
+- Slide
+- ~~Diving~~
+- ~~Crawling~~
+- ~~Wall Running~~
+- ~~Wall Holding~~
+- ~~Mantling~~
 
-Ill turn this into multiple pages another time :P
+——————Enchantments——————
+
+- Air Stride
+- ~~Double Jump~~
+- Dead Man’s Sprint
+- Curse of Atrophy
+- ~~Lung Capacity~~
+- ~~Rapid Recovery~~
+- ~~Strong Legs~~
