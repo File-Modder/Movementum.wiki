@@ -1,5 +1,3 @@
-# Sliding:
-
 ——————Controls——————
 
 Default Key: Left Control 
