@@ -25,6 +25,6 @@ This wiki is a WIP and will be constantly updating
 - ~~Double Jump~~
 - Dead Man’s Sprint
 - Curse of Atrophy
-- ~~Lung Capacity~~
+- ~~Vigor~~
 - ~~Rapid Recovery~~
 - ~~Strong Legs~~
