@@ -12,7 +12,7 @@ This wiki is a WIP and will be constantly updating
 (Anything struck out is a upcoming feature)
 
 ——————Movement——————
-- Slide
+- [Sliding](https://github.com/File-Modder/Movementum/wiki/_Sliding)
 - ~~Diving~~
 - ~~Crawling~~
 - ~~Wall Running~~
