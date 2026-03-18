@@ -9,6 +9,8 @@ Category: Movement
 
 —— Must be: ——
 \
+Pressing Your Sprint Keybind
+\
 On Ground
 \
 Sprinting
@@ -28,3 +30,13 @@ Crouching
 —— Stamina: ——
 \
 Base Max Stamina: 2000
+\
+Lung Capacity 1: 2500
+\
+Lung Capacity 2: 2500
+\
+Lung Capacity 3: 2500
+\
+Lung Capacity 4: 
+
+Lung Capacity 4: 
