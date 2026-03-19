@@ -50,7 +50,7 @@ Base Regen Speed While Moving: 200/sec
 Base Regen Speed While Still: 500/sec
 \
 \
-~~Rapid Recovery 1 (Moving): 300/sec
+Rapid Recovery 1 (Moving): 300/sec
 \
 Rapid Recovery 1 (standing): 600/sec
 \
