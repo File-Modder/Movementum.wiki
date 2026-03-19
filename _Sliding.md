@@ -62,4 +62,4 @@ Rapid Recovery 2 (standing): 700/sec
 \
 Rapid Recovery 3 (Moving): 500/sec
 \
-Rapid Recovery 3 (standing): 800/sec~~
+Rapid Recovery 3 (standing): 800/sec
