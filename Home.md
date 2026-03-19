@@ -25,6 +25,6 @@ This wiki is a WIP and will be constantly updating
 - ~~Double Jump~~
 - Dead Man’s Sprint
 - Curse of Atrophy
-- ~~Vigor~~
+- [Vigor](https://github.com/File-Modder/Movementum/wiki/_vigor)
 - ~~Rapid Recovery~~
 - ~~Strong Legs~~
