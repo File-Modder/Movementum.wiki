@@ -27,4 +27,4 @@ This wiki is a WIP and will be constantly updating
 - Curse of Atrophy
 - [Vigor](https://github.com/File-Modder/Movementum/wiki/_vigor)
 - Rapid Recovery
-- Strong Legs
+- ~~Strong Legs~~
