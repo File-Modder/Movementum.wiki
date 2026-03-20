@@ -17,29 +17,29 @@ Vigor 5: 5000
 \
 —— Enchantment: ——
 \
-supported items: #minecraft:enchantable/chest_armor
+Supported Items: #minecraft:enchantable/chest_armor
 \
-primary_items: #minecraft:enchantable/chest_armor
+Primary Items: #minecraft:enchantable/chest_armor
 \
-weight: 1
+Weight: 1
 \
-max_level: 5
+Max Level: 5
 \
 \
 — Min Cost —
 \
-base: 7
+Base: 7
 \
-per_level_above_first: 5
+Per Level Above First: 5
 \
 \
 — Max Cost —
 \
-base: 15,
+Base: 15,
 \
-per level above first: 5
+Per Level Above First: 5
 \
 \
-anvil_cost: 10,
+Anvil Cost: 10,
 \
-slots: chest
+Slots: chest
