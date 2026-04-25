@@ -1,7 +1,7 @@
 movin quick twin
 
 ## Controls
-**Default Key:** `Left Control`\n
+**Default Key:** `Left Control`
 **Category:** `Movement`
 
 ## Criteria
