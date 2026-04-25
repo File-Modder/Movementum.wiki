@@ -1,7 +1,7 @@
 # *Welcome to the Movementum Wiki!*
 This wiki is primarily made by File and MozzieGlazer and is an active WIP that will actively be updated.
 
-## **What is added by the mod?**
+## **Added Features**
 ### **Movement**
 - [Sliding](https://github.com/File-Modder/Movementum/wiki/_Sliding)
 
@@ -14,8 +14,9 @@ This wiki is primarily made by File and MozzieGlazer and is an active WIP that w
 - Rapid Recovery
 
 ### **Planned Features**
-- ~~Diving~~
-- ~~Crawling~~
-- ~~Wall Running~~
-- ~~Wall Holding~~
-- ~~Mantling~~
+A wiki page will be added for each feature upon or shortly after release.
+- Diving
+- Crawling
+- Wall Running
+- Wall Holding
+- Mantling
