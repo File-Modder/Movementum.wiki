@@ -1,7 +1,6 @@
 # *Welcome to the Movementum Wiki!*
 This wiki is primarily made by File and MozzieGlazer and is an active WIP that will actively be updated.
-\
-\
+
 ## **What is added by the mod?**
 ### **Movement**
 - [Sliding](https://github.com/File-Modder/Movementum/wiki/_Sliding)
