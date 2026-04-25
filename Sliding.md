@@ -1,4 +1,3 @@
-# Sliding
 movin quick twin
 
 ## Controls
