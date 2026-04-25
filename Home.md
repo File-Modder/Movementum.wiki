@@ -1,4 +1,4 @@
-# **Welcome to the Movementum Wiki!** <img width="30" height="30" alt="movementum" src="https://github.com/user-attachments/assets/8f309f09-e7a8-475e-84f9-c8658cbb0735" />
+# **Welcome to the Movementum Wiki!** <img width="30" height="1000000" alt="movementum" src="https://github.com/user-attachments/assets/8f309f09-e7a8-475e-84f9-c8658cbb0735" />
 This wiki is primarily made by File and ItsInfinity and is an active WIP that will actively be updated.
 
 ## **Added Features**
