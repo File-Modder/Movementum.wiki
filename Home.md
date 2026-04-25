@@ -1,4 +1,4 @@
-# *Welcome to the Movementum Wiki!*
+# **Welcome to the Movementum Wiki!**
 This wiki is primarily made by File and MozzieGlazer and is an active WIP that will actively be updated.
 
 ## **Added Features**
