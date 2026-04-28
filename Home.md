@@ -14,7 +14,7 @@ This wiki is primarily made by File and ItsInfinity and is an active WIP that wi
 - Rapid Recovery
 
 ### **Planned Features**
-A wiki page will be added for each feature upon or shortly after release.
+features coming in future updates or patches. A wiki page will be added for each feature upon or shortly after release.
 - Diving
 - Crawling
 - Wall Running
